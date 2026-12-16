@@ -22,7 +22,7 @@ static VISIBLE_CAMERA: LazyLock<Regex> = LazyLock::new(|| {
 });
 static NEGATIVE_PHRASE: LazyLock<Regex> = LazyLock::new(|| {
     Regex::new(
-        r"(?i)\b(?:no|never|without|zero)\s+(?:a\s+|any\s+|visible\s+|other\s+|second\s+)?(?:phone|smartphone|iphone|camera|dslr|lens|tripod|camcorder|people|person|woman|man|partner|text|watermark|logo|genitals?)\b[^.]*",
+        r"(?i)\b(?:no|never|without|zero)\s+(?:a\s+|any\s+|visible\s+|other\s+|second\s+)?(?:phone|smartphone|iphone|camera|dslr|lens|tripod|camcorder|people|person|woman|man|partner|text|watermark|logo|genitals?|full\s+nudity|fully\s+nude|nude|naked|nudity)\b[^.]*",
     )
     .unwrap()
 });
