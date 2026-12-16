@@ -1,0 +1,54 @@
+[package]
+name = "muse"
+version = "0.1.0"
+edition = "2024"
+publish = false
+description = "muse — build a complete Neroka identity reference set in one go"
+license = "MIT"
+repository = "https://github.com/vreid/muse-rs"
+default-run = "muse"
+
+[dependencies]
+anyhow = "1"
+base64 = "0.22"
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
+clap = { version = "4.6", features = ["derive"] }
+regex = "1"
+reqwest = { version = "0.13", default-features = false, features = ["blocking", "json", "rustls"] }
+rust-embed = { version = "8.14", features = ["debug-embed"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
+unreachable_pub = "warn"
+unused_qualifications = "deny"
+trivial_numeric_casts = "deny"
+unused_import_braces = "deny"
+unused_lifetimes = "deny"
+variant_size_differences = "warn"
+
+[lints.clippy]
+all = { level = "deny", priority = -1 }
+pedantic = { level = "warn", priority = -1 }
+nursery = { level = "warn", priority = -1 }
+cargo = { level = "warn", priority = -1 }
+too_many_lines = "allow"
+module_name_repetitions = "allow"
+missing_errors_doc = "allow"
+missing_panics_doc = "allow"
+must_use_candidate = "allow"
+struct_excessive_bools = "allow"
+fn_params_excessive_bools = "allow"
+option_if_let_else = "allow"
+map_unwrap_or = "allow"
+similar_names = "allow"
+items_after_statements = "allow"
+needless_pass_by_value = "allow"
+doc_markdown = "allow"
+implicit_hasher = "allow"
+multiple_crate_versions = "allow"
+redundant_pub_crate = "allow"
+missing_const_for_fn = "allow"
+trivially_copy_pass_by_ref = "allow"
